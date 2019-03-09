@@ -4,7 +4,7 @@
 ### 交互 
 
 **显示消息提示框**  
-`wx.showToast(text)  `  
+`apiobj.showToast(text)  `  
 参数  
 text  
 
