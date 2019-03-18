@@ -42,7 +42,5 @@ text
 |------	|------	|--------|------	|------	|  
 | loadingtext  | string|    | 否 |   | 提示的内容    |      |   
 
-`apiobj.hideLoading()  `  
-
-关闭等待框
+`apiobj.hideLoading()  ` 关闭等待框
  
