@@ -41,3 +41,37 @@ text
 
 `apiobj.hideLoading()  ` 关闭等待框
  
+#### showActionSheet  
+`apiobj.showActionSheet(groups,title,callback)`
+
+| 参数 	| 类型 	| 默认值 | 必填 	| 说明 	|  
+|------	|------	|--------|------	|------	|  
+| groups  | Array.<string> |    | 是 |   | 操作菜单数组    |      |   
+| title  | string |  null  | 否 |   | 菜单标题    |  没有标题可写null     |  
+| groucallbackps  | function |    | 是 |   | 点击菜单回调    |      |  
+
+````
+var buttons1 = [
+    {
+      text: '清仓'
+    },
+    {
+      text: '卖出',
+      color: '#FF0000'
+    },
+    {
+      text: '买入',
+      dataset:{"action":"buy"}
+    }
+  ];
+var buttons2 = [
+    {
+      text: '取消'
+    }
+  ];
+var groups = [buttons1, buttons2];
+apiobj.showActionSheet(groups,"请您选择要执行的操作。",function(result){
+	console.log("actionsheet选择了>>>",JSON.stringify(result))
+})
+
+````
