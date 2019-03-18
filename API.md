@@ -1,5 +1,7 @@
 
-## 界面
+### 引用  
+在页面逻辑js中引入  
+`let apiobj=this.getApi();`
 
 ### 交互 
 
