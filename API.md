@@ -22,7 +22,7 @@ text
 |------	|------	|--------|------	|------	|  
 | text  | string|    | 是 |   | 提示的内容    |      |  
 | title  | string|   | 否 |    | 提示的标题    |      |  
-| callback  | function | 否     | 回调函数    | 用户点击确定后回调    |  
+| callback  | function |  | 否     | 回调函数    | 用户点击确定后回调    |  
 
 #### comfirm 确认框
 `apiobj.comfirm(msg,title,callback)  `  
@@ -32,7 +32,7 @@ text
 |------	|------	|--------|------	|------	|  
 | text  | string|    | 是 |   | 提示的内容    |      |  
 | title  | string|   | 否 |    | 提示的标题    |      |  
-| callback  | function | 否     | 回调函数    | 用户点击确定或取消后回调    |  
+| callback  | function  | | 否     | 回调函数    | 用户点击确定或取消后回调    |  
 
 
  
