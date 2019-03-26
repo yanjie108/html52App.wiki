@@ -48,6 +48,7 @@
 | title  | string |  null  | 否 |   | 菜单标题    |  没有标题可写null     |  
 | groucallbackps  | function |    | 是 |   | 点击菜单回调    |      |  
 
+举个栗子：   
 ````
 var buttons1 = [
     {
