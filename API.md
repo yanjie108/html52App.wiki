@@ -94,6 +94,7 @@ apiobj.showActionSheet(groups,"请您选择要执行的操作。",function(resul
 ### 网络  
 #### 发起请求  
 `apiobj.request(settings) `     
+`返回值 Promise 对象`  
 参数settings 对象描述    
 
 | 名称 	| 类型 	| 默认值 | 必填 	| 说明 	|  
@@ -101,6 +102,8 @@ apiobj.showActionSheet(groups,"请您选择要执行的操作。",function(resul
 | url  | string| | 是 | 服务器接口地址    | 
 | data  | string/object | | 否 | 请求的参数 | 
 |header	| Object| |否 |	设置请求的 header|  
-|method	|string	|GET |	否|	HTTP 请求方法|	
+|method	|string	|GET |	否|	HTTP 请求方法(GET/POST)|	
 |dataType|string|json |	否|	返回的数据格式(json/jsonp) |
+
+
 
