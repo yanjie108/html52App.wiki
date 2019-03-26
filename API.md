@@ -91,5 +91,15 @@ apiobj.showActionSheet(groups,"请您选择要执行的操作。",function(resul
 | callback  | function| | 是 | 回调函数    |   |  
 | delay  | number| | 是 | 延迟的时间，函数的调用会在该延迟之后发生，单位 ms    |   |  
 
-
+### 网络  
+#### 发起请求  
+`apiobj.request(settings) `     
+参数settings 对象描述    
+| 名称 	| 类型 	| 默认值 | 必填 	| 说明 	|  
+|------	|------	|--------|------|------	|  
+| url  | string| | 是 | 服务器接口地址    | 
+| data  | string/object | | 否 | 请求的参数 | 
+|header	| Object| |否 |	设置请求的 header|  
+|method	|string	|GET |	否|	HTTP 请求方法|	
+|dataType|string|json |	否|	返回的数据格式(json/jsonp) |
 
