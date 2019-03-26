@@ -95,6 +95,7 @@ apiobj.showActionSheet(groups,"请您选择要执行的操作。",function(resul
 #### 发起请求  
 `apiobj.request(settings) `     
 参数settings 对象描述    
+
 | 名称 	| 类型 	| 默认值 | 必填 	| 说明 	|  
 |------	|------	|--------|------|------	|  
 | url  | string| | 是 | 服务器接口地址    | 
