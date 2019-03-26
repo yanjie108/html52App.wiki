@@ -82,4 +82,14 @@ apiobj.showActionSheet(groups,"请您选择要执行的操作。",function(resul
 |------	|------	|--------|------|------	|  
 | html  | string| | 是 | 模态布局html    |   |  
 
+### 定时器  
+#### 模态视图  
+`apiobj.setTimeout(function callback, number delay) `    
+  
+| 参数 	| 类型 	| 默认值 | 必填 	| 说明 	|  
+|------	|------	|--------|------|------	|  
+| callback  | function| | 是 | 回调函数    |   |  
+| delay  | number| | 是 | 延迟的时间，函数的调用会在该延迟之后发生，单位 ms    |   |  
+
+
 
