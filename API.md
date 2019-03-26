@@ -76,10 +76,9 @@ apiobj.showActionSheet(groups,"请您选择要执行的操作。",function(resul
 ````
 
 #### 模态视图
-`apiobj.showModal(html) `  
-参数  
-   
-| 属性 	| 类型 	| 默认值 | 必填 	| 说明 	|  
+`apiobj.showModal(html) `    
+  
+| 参数 	| 类型 	| 默认值 | 必填 	| 说明 	|  
 |------	|------	|--------|------|------	|  
 | html  | string| | 是 | 模态布局html    |   |  
 
