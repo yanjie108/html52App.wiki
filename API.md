@@ -21,8 +21,8 @@
 | title  | string|   | 否 |    | 提示的标题    |      |  
 | callback  | function |  | 否     | 回调函数    | 用户点击确定后回调    |  
 
-#### comfirm 确认框
-`apiobj.comfirm(msg,title,callback)  `   
+#### confirm 确认框
+`apiobj.confirm(msg,title,callback)  `   
 
 | 参数 	| 类型 	| 默认值 | 必填 	| 说明 	|  
 |------	|------	|--------|------	|------	|  
@@ -83,7 +83,6 @@ apiobj.showActionSheet(groups,"请您选择要执行的操作。",function(resul
 | html  | string| | 是 | 模态布局html    |   |  
 
 ### 定时器  
-#### 模态视图  
 `apiobj.setTimeout(function callback, number delay) `    
   
 | 参数 	| 类型 	| 默认值 | 必填 	| 说明 	|  
