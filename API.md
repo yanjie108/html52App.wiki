@@ -82,6 +82,7 @@ apiobj.showActionSheet(groups,"请您选择要执行的操作。",function(resul
 |------	|------	|--------|------|------	|  
 | html  | string| | 是 | 模态布局html    |   |  
 
+
 ### 定时器  
 `apiobj.setTimeout(function callback, number delay) `    
   
