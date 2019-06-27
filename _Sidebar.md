@@ -1,8 +1,8 @@
 ## 概况
 
 * [H52APP介绍](https://github.com/yanjie108/html52App/wiki)
-* [FAQ](https://github.com/yanjie108/html52App/wiki/API)
-* [更新日志](https://github.com/yanjie108/html52App/wiki/API)
+* [FAQ](https://github.com/yanjie108/html52App/wiki)
+* [更新日志](https://github.com/yanjie108/html52App/wiki)
 
 ## 开发
 * [框架](https://github.com/yanjie108/html52App/wiki/框架)
