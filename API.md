@@ -12,6 +12,13 @@
 |------	|------	|--------|------|------	|  
 | text  | string| | 是 | 提示的内容    |   |  
 
+`apiobj.showToast(Object options)  `  
+ 
+| 参数  	| 类型 	| 默认值 | 必填 	| 说明 	|  
+|------	|------	|--------|------|------	|  
+| type  | string| | 是 | 提示的内容    |   |  
+| text  | string| | 是 | 提示的内容    |   |  
+
 #### alert 警告框
 `apiobj.alert(msg,title,callback)  `  
   
