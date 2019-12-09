@@ -10,7 +10,7 @@
 * [API](https://github.com/yanjie108/html52App/wiki/API)
    * [交互](https://github.com/yanjie108/html52App/wiki/交互)
    * [网络](https://github.com/yanjie108/html52App/wiki/网络)
-   * [存储](https://github.com/yanjie108/html52App/wiki/存储)
+   * [存储](https://github.com/yanjie108/html52App/wiki/数据存储)
 ## test
 
 * [A](https://github.com/yanjie108/html52App/wiki)
