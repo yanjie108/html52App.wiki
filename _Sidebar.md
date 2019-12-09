@@ -8,9 +8,9 @@
 * [框架](https://github.com/yanjie108/html52App/wiki/框架)
 * [组件](https://github.com/yanjie108/html52App/wiki/组件)
 * [API](https://github.com/yanjie108/html52App/wiki/API)
-   * [交互](https://github.com/yanjie108/html52App/wiki/interaction)
-   * [网络](https://github.com/yanjie108/html52App/wiki/net)
-   * [存储](https://github.com/yanjie108/html52App/wiki/store)
+   * [交互](https://github.com/yanjie108/html52App/wiki/交互)
+   * [网络](https://github.com/yanjie108/html52App/wiki/网络)
+   * [存储](https://github.com/yanjie108/html52App/wiki/存储)
 ## test
 
 * [A](https://github.com/yanjie108/html52App/wiki)
