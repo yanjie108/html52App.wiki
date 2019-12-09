@@ -9,7 +9,7 @@
 * [组件](https://github.com/yanjie108/html52App/wiki/组件)
 * [API](https://github.com/yanjie108/html52App/wiki/API)
    * [交互](https://github.com/yanjie108/html52App/wiki/interaction)
-   * [网格](https://github.com/yanjie108/html52App/wiki/net)
+   * [网络](https://github.com/yanjie108/html52App/wiki/net)
    * [存储](https://github.com/yanjie108/html52App/wiki/store)
 ## test
 
