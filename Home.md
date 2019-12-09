@@ -7,6 +7,8 @@ HTML52App 是一种基于HTML、JS(ES6)、CSS编写的运行于手机端的App�
 
 熟练工可使用 editplus,subline,UltraEdit 即可，可不用安装web服务器,直接chrome打开本地文件方式。
 
+字符集统一使用UTF-8
+
 ### 平台支持
 iOS 9.0及以上
 
